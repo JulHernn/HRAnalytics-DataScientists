@@ -126,6 +126,7 @@ Dataset Link: [Kaggle](https://www.kaggle.com/datasets/karthickveerakumar/salary
 Example using TensorFlow
 
 Dataset: https://www.kaggle.com/datasets/marquis03/cats-and-dogs
+
 Notebook: [classificationCatsDogs.ipynb](./classificationCatsDogs.ipynb)
 
 ### Support Vector Machine (SVM) - Classification Edition
