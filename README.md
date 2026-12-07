@@ -123,6 +123,11 @@ Dataset Link: [Kaggle](https://www.kaggle.com/datasets/karthickveerakumar/salary
 
 - [Types of Classification](./docs/classification/typesOfClassification.md)
 
+Example using TensorFlow
+
+Dataset: https://www.kaggle.com/datasets/marquis03/cats-and-dogs
+Notebook: [classificationCatsDogs.ipynb](./classificationCatsDogs.ipynb)
+
 ### Support Vector Machine (SVM) - Classification Edition
 
 Code: [sv-classifier-practice](./sv-classifier-practice.ipynb)

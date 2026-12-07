@@ -3,7 +3,7 @@
 There are 3 types of Classification
 - Binary Classfication
 - Multiclass Classification
-- Multilable Classification
+- Multilabel Classification
 
 # Dataset Examples
 
